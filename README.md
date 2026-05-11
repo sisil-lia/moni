@@ -1,2 +1,0 @@
-# moni
-laravel-moni
